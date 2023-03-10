@@ -17,4 +17,7 @@ Tools에서 Board esp32에서 esp32 Dev Module 선택
 코드 입력
 
 성공 영상
-https://user-images.githubusercontent.com/104801221/224249298-c7dab130-e4b9-4970-900e-0fb84b327541.mp4
+
+https://user-images.githubusercontent.com/104801221/224249669-3510b32c-7127-4e50-b081-8372a8039c6a.mp4
+
+
