@@ -2,18 +2,7 @@ Tools에서 Board esp32에서 esp32 Dev Module 선택
 
 포트 확인이 안되어서 따로 설치하여 연결
 
-`int LED_BUILTIN = 2;`
-
-`void setup() {`
-  `pinMode(LED_BUILTIN, OUTPUT);`
-`}`
-`void loop() {`
-  `digitalWrite(LED_BUILTIN, HIGH);`
-  `delay(200);`
-  `digitalWrite(LED_BUILTIN, LOW);`
-  `delay(200);`
-`}`
-
+![화면 캡처 2023-03-10 162134](https://user-images.githubusercontent.com/104801221/224249944-a406c893-cef2-47a6-b1b0-5263076c1a8f.png)
 코드 입력
 
 성공 영상
